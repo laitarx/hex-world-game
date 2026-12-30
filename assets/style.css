@@ -66,3 +66,4 @@ footer{background:var(--deep);padding:36px max(24px,calc((100vw - 1320px)/2)) 48
 .rules main{grid-template-columns:1fr;padding:20px 16px 60px}.toc{position:static;max-height:none;grid-template-columns:1fr 1fr}.toc input{grid-column:1/-1}.doc table{font-size:14px}.doc td,.doc th{padding:8px 5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{nav,.toc,footer .btn{display:none}body,.rules main{background:#fff;color:#000;display:block}.doc th{color:#000}}
+.face.b strong.long{font-size:21px;line-height:1.4}@media(max-width:760px){.face.b strong.long{font-size:18px}}
