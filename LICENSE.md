@@ -1,6 +1,6 @@
 # حقوق النشر وشروط الاستخدام
 
-© 2026 laitarx وشركاؤه في تصميم اللعبة ("أصحاب الحقوق"). جميع الحقوق محفوظة.
+© 2026–2027 laitarx وشركاؤه في تصميم اللعبة ("أصحاب الحقوق"). جميع الحقوق محفوظة.
 
 **ما تشمله الحقوق:** نصوص كتيب القواعد، ووصف الفكرة كما هو مكتوب، ونصوص البطاقات والمهمات، والجداول بصياغتها وترتيبها، وتصميم الخريطة، والرسومات، والهوية البصرية، والشيفرة البرمجية، وكل الملفات في هذا المستودع، بأقصى ما يسمح به النظام.
 
@@ -23,7 +23,7 @@
 
 # Copyright and terms of use
 
-© 2026 laitarx and co-designers (the "Rights Holders"). All rights reserved.
+© 2026–2027 laitarx and co-designers (the "Rights Holders"). All rights reserved.
 
 This covers the rulebook text, the written description of the concept, card and mission texts, tables as expressed and arranged, map design, artwork, visual identity, code and all other files in this repository, to the fullest extent permitted by law.
 

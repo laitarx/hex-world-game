@@ -1,0 +1,9 @@
+# Warfold
+
+> Warfold is a free online turn-based strategy game on a world map for 1 to 6 players. Build cities, trade, fight with dice and finish a secret mission.
+
+- [Play in the browser](https://warfold.yusefai.com/)
+- [Guide in English](https://warfold.yusefai.com/guide-en)
+- [Guide in Arabic](https://warfold.yusefai.com/guide)
+- [3D map tour, Arabic](https://laitarx.github.io/hex-world-game/)
+- [Full rulebook, Arabic](https://laitarx.github.io/hex-world-game/rules.html)
